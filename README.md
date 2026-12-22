@@ -5,6 +5,10 @@
 **Software Engineer**<br />
 [yuwilliam.com](https://www.yuwilliam.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/will-yu-56b101a8/)
 
+<a href="https://wyu6609.github.io/pearl-garage/explodedview/"><picture><source media="(max-width: 600px)" srcset="assets/pearl-garage-mobile.webp"><img width="100%" src="assets/pearl-garage.webp" alt="Pearl Garage: my 2022 Toyota RAV4 Hybrid SE rotating, coming apart, and reassembling. Explore the 3D model." /></picture></a>
+
+<p align="center">Built with Three.js and React &nbsp; · &nbsp; <a href="https://github.com/wyu6609/pearl-garage">View source</a></p>
+
 ## Languages and tools
 
 <table>
