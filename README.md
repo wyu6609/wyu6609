@@ -50,6 +50,26 @@
   </tr>
 </table>
 
+## AI-assisted engineering workflow
+
+I use AI agents to accelerate the software development lifecycle while retaining ownership of product decisions, architecture, code review and release quality.
+
+```mermaid
+flowchart LR
+  subgraph T["Traditional team"]
+    direction TB
+    A["Product owner"] --> B["Project manager"] --> C["Architect"] --> D["Developers"] --> E["QA engineers"] --> F["DevOps"]
+  end
+  subgraph S["My AI-assisted workflow"]
+    direction TB
+    G["Will Yu · Decision maker"] --> H["AI agents · Planning, architecture, development, QA and DevOps"]
+    H --> I["GitHub + CI/CD"]
+    I --> J["Human review and validation"]
+  end
+```
+
+Follow this workflow in practice: [RigForge source code](https://github.com/wyu6609/rigforge) · [Public project roadmap](https://github.com/users/wyu6609/projects/1).
+
 ## GitHub activity
 
 <p align="center">
