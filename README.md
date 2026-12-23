@@ -54,7 +54,7 @@
 
 I use AI-assisted development to accelerate implementation and testing while retaining ownership of requirements, architectural decisions, code review and release quality.
 
-<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Five-stage AI-assisted engineering workflow with human-led decisions and quality review" /></p>
+<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Side-by-side comparison of traditional and AI-assisted development with human-led requirements and review" /></p>
 
 ## GitHub activity
 
