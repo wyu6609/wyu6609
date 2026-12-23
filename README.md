@@ -52,9 +52,9 @@
 
 ## AI-assisted engineering workflow
 
-I use AI agents to accelerate the software development lifecycle while retaining ownership of product decisions, architecture, code review and release quality.
+I use AI-assisted development to accelerate implementation and testing while retaining ownership of requirements, architectural decisions, code review and release quality.
 
-<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Traditional team and AI-assisted engineering workflow, side by side" /></p>
+<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Five-stage AI-assisted engineering workflow with human-led decisions and quality review" /></p>
 
 ## GitHub activity
 
