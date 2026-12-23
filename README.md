@@ -54,28 +54,7 @@
 
 I use AI agents to accelerate the software development lifecycle while retaining ownership of product decisions, architecture, code review and release quality.
 
-```mermaid
-flowchart LR
-  subgraph T["Traditional team"]
-    direction TB
-    A["Product owner"] --> B["Project manager"]
-    B --> C["Architect"]
-    C --> D["Developers"]
-    D --> E["QA engineers"]
-    E --> F["DevOps"]
-  end
-  subgraph S["AI-assisted solo development"]
-    direction TB
-    G["Will Yu<br/>Product decisions"] --> H["AI agents<br/>Planning and architecture"]
-    H --> I["AI agents<br/>Development and testing"]
-    I --> J["GitHub<br/>Issues and pull requests"]
-    J --> K["Human review<br/>Quality validation"]
-    K --> L["CI/CD<br/>Release and deployment"]
-  end
-  T ~~~ S
-```
-
-Follow this workflow in practice: [RigForge source code](https://github.com/wyu6609/rigforge) · [Public project roadmap](https://github.com/users/wyu6609/projects/1).
+<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Traditional team and AI-assisted engineering workflow, side by side" /></p>
 
 ## GitHub activity
 
