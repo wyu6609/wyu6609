@@ -1,68 +1,45 @@
-# Hi, I’m Will Yu 👨‍💻
+# Will Yu
 
-<img align="right" src="https://komarev.com/ghpvc/?username=wyu6609&style=flat-square&color=blue" alt="Profile views" />
+**Software Engineer**
 
-**Software Engineer**<br />
-[yuwilliam.com](https://www.yuwilliam.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/will-yu-56b101a8/)
+Backend systems, distributed applications and interactive software.
+
+[Portfolio](https://www.yuwilliam.com) · [LinkedIn](https://www.linkedin.com/in/will-yu-56b101a8/)
 
 <a href="https://wyu6609.github.io/pearl-garage/explodedview/"><picture><source media="(max-width: 600px)" srcset="assets/pearl-garage-mobile.webp"><img width="100%" src="assets/pearl-garage.webp" alt="Pearl Garage: my 2022 Toyota RAV4 Hybrid SE rotating, coming apart, and reassembling. Explore the 3D model." /></picture></a>
 
 <p align="center">Built with Three.js and React &nbsp; · &nbsp; <a href="https://github.com/wyu6609/pearl-garage">View source</a></p>
 
-## Languages and tools
+## Selected projects
 
 <table>
   <tr>
-    <td width="420" valign="top">
-      <strong>Backend</strong><br /><br />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="33" height="33" alt="Java" title="Java">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="33" height="33" alt="Spring" title="Spring">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="33" height="33" alt="Node.js" title="Node.js">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original-wordmark.svg" width="33" height="33" alt="Ruby" title="Ruby">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" width="33" height="33" alt="Ruby on Rails" title="Ruby on Rails">
-    </td>
-    <td width="420" valign="top">
-      <strong>Frontend</strong><br /><br />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="33" height="33" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="33" height="33" alt="React" title="React">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="33" height="33" alt="Redux" title="Redux">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain-wordmark.svg" width="33" height="33" alt="CSS3" title="CSS3">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/materialui/materialui-original.svg" width="33" height="33" alt="Material UI" title="Material UI">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/bootstrap/bootstrap-original.svg" width="33" height="33" alt="Bootstrap" title="Bootstrap">
-    </td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/pearl-garage/"><img width="100%" src="https://www.yuwilliam.com/pearl-garage-laptop-transparent.webp" alt="Pearl Garage portfolio preview" /></a><br /><strong>Pearl Garage</strong><br />Interactive vehicle customization, exploded component views and driving simulation.<br /><a href="https://wyu6609.github.io/pearl-garage/">Live demo</a> · <a href="https://github.com/wyu6609/pearl-garage">Source</a></td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/anatomy-atlas/"><img width="100%" src="https://www.yuwilliam.com/anatomy-transparent.webp" alt="Anatomy Atlas portfolio preview" /></a><br /><strong>Anatomy Atlas</strong><br />Interactive anatomical models, body systems and cutaway visualization.<br /><a href="https://wyu6609.github.io/anatomy-atlas/">Live demo</a> · <a href="https://github.com/wyu6609/anatomy-atlas">Source</a></td>
   </tr>
   <tr>
-    <td width="420" valign="top">
-      <strong>Data &amp; cloud</strong><br /><br />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/postgresql/postgresql-original-wordmark.svg" width="33" height="33" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="33" height="33" alt="MySQL" title="MySQL">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/sqlite/sqlite-original-wordmark.svg" width="33" height="33" alt="SQLite" title="SQLite">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/firebase/firebase-plain.svg" width="33" height="33" alt="Firebase" title="Firebase">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/heroku/heroku-plain.svg" width="33" height="33" alt="Heroku" title="Heroku">
-    </td>
-    <td width="420" valign="top">
-      <strong>Developer tools</strong><br /><br />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" width="33" height="33" alt="Git" title="Git">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/github/github-original.svg" width="33" height="33" alt="GitHub" title="GitHub">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/npm/npm-original-wordmark.svg" width="33" height="33" alt="npm" title="npm">&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/vscode/vscode-original.svg" width="33" height="33" alt="Visual Studio Code" title="Visual Studio Code">
-    </td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/violet-pocket-ps1/"><img width="100%" src="https://www.yuwilliam.com/violet-pocket-ps1-laptop-transparent.webp" alt="Violet Pocket PS1 portfolio preview" /></a><br /><strong>Violet Pocket PS1</strong><br />PlayStation emulation with browser-based game saves.<br /><a href="https://wyu6609.github.io/violet-pocket-ps1/">Live demo</a> · <a href="https://github.com/wyu6609/violet-pocket-ps1">Source</a></td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/violet-pocket-sp/"><img width="100%" src="https://www.yuwilliam.com/project-laptops-transparent.svg#violet-pocket-sp" alt="Violet Pocket SP portfolio preview" /></a><br /><strong>Violet Pocket SP</strong><br />Game Boy Advance emulation with a handheld interface.<br /><a href="https://wyu6609.github.io/violet-pocket-sp/">Live demo</a> · <a href="https://github.com/wyu6609/violet-pocket-sp">Source</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/object-atlas/"><img width="100%" src="https://www.yuwilliam.com/project-laptops-transparent.svg#object-atlas" alt="Object Atlas portfolio preview" /></a><br /><strong>Object Atlas</strong><br />Real-time webcam object detection and counting.<br /><a href="https://wyu6609.github.io/object-atlas/">Live demo</a> · <a href="https://github.com/wyu6609/object-atlas">Source</a></td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/emotion-ai/"><img width="100%" src="https://www.yuwilliam.com/project-laptops-transparent.svg#emotion-ai" alt="EmotionAI portfolio preview" /></a><br /><strong>EmotionAI</strong><br />On-device facial expression scoring and visualization.<br /><a href="https://wyu6609.github.io/emotion-ai/">Live demo</a> · <a href="https://github.com/wyu6609/emotion-ai">Source</a></td>
   </tr>
 </table>
+
+<p align="center"><a href="https://www.yuwilliam.com/projects">Explore all projects</a></p>
+
+## Technical stack
+
+| Domain | Technologies |
+| --- | --- |
+| Backend & distributed systems | Java · Spring Boot · Kafka · REST APIs · Microservices |
+| Cloud & infrastructure | AWS · ECS · Terraform |
+| Data & caching | DynamoDB · PostgreSQL · Valkey |
+| Frontend & visualization | JavaScript · React · Three.js · WebGL |
 
 ## AI-assisted engineering workflow
 
 I use AI-assisted development to accelerate implementation and testing while retaining ownership of requirements, architectural decisions, code review and release quality.
 
 <p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Side-by-side comparison of traditional and AI-assisted development with human-led requirements and review" /></p>
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wyu6609&layout=compact&langs_count=8&hide_border=true&hide=html,css,batchfile,shell,procfile,pug,scss,go&title_color=000000&icon_color=000000&text_color=000000&bg_color=ffffff" width="300" alt="Most used languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wyu6609" width="420" alt="GitHub contributions and streaks" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wyu6609/wyu6609/output/github-contribution-grid-snake.svg" alt="Animated snake eating my contribution graph" />
-</p>
