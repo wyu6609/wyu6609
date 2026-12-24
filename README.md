@@ -37,9 +37,3 @@ Backend systems, distributed applications and interactive software.
 | Cloud & infrastructure | AWS · ECS · Terraform |
 | Data & caching | DynamoDB · PostgreSQL · Valkey |
 | Frontend & visualization | JavaScript · React · Three.js · WebGL |
-
-## AI-assisted engineering workflow
-
-I use AI-assisted development to accelerate implementation and testing while retaining ownership of requirements, architectural decisions, code review and release quality.
-
-<p align="center"><img src="assets/engineering-workflow.svg" width="760" alt="Side-by-side comparison of traditional and AI-assisted development with human-led requirements and review" /></p>
