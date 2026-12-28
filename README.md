@@ -6,15 +6,15 @@ Backend systems, distributed applications and interactive software.
 
 [Portfolio](https://www.yuwilliam.com) · [LinkedIn](https://www.linkedin.com/in/will-yu-56b101a8/)
 
-<a href="https://wyu6609.github.io/pearl-garage/explodedview/"><picture><source media="(max-width: 600px)" srcset="assets/pearl-garage-mobile.webp"><img width="100%" src="assets/pearl-garage.webp" alt="Pearl Garage: my 2022 Toyota RAV4 Hybrid SE rotating, coming apart, and reassembling. Explore the 3D model." /></picture></a>
+<a href="https://wyu6609.github.io/AutoSchema3D/"><picture><source media="(max-width: 600px)" srcset="assets/autoschema3d-mobile.webp"><img width="100%" src="assets/autoschema3d.webp" alt="Explore AutoSchema3D. A Toyota RAV4 Hybrid and a Tesla Model Y Juniper rotate, separate into parts and reassemble." /></picture></a>
 
-<p align="center">Built with Three.js and React &nbsp; · &nbsp; <a href="https://github.com/wyu6609/pearl-garage">View source</a></p>
+<p align="center"><a href="https://wyu6609.github.io/AutoSchema3D/"><strong>AutoSchema3D</strong></a> &nbsp; · &nbsp; Built with Three.js and React &nbsp; · &nbsp; <a href="https://github.com/wyu6609/AutoSchema3D">View source</a></p>
 
 ## Selected projects
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://wyu6609.github.io/pearl-garage/"><img width="100%" src="https://www.yuwilliam.com/pearl-garage-laptop-transparent.webp" alt="Pearl Garage portfolio preview" /></a><br /><strong>Pearl Garage</strong><br />Interactive vehicle customization, exploded component views and driving simulation.<br /><a href="https://wyu6609.github.io/pearl-garage/">Live demo</a> · <a href="https://github.com/wyu6609/pearl-garage">Source</a></td>
+    <td width="50%" valign="top"><a href="https://wyu6609.github.io/AutoSchema3D/"><img width="100%" src="https://www.yuwilliam.com/autoschema3d-laptop-transparent.webp" alt="AutoSchema3D on a MacBook showing an exploded view of the RAV4 Hybrid" /></a><br /><strong>AutoSchema3D</strong><br />Take apart a Toyota RAV4 Hybrid and a Tesla Model Y Juniper in 3D. Follow narrated animations in five languages.<br /><a href="https://wyu6609.github.io/AutoSchema3D/">Live demo</a> · <a href="https://github.com/wyu6609/AutoSchema3D">Source</a></td>
     <td width="50%" valign="top"><a href="https://wyu6609.github.io/anatomy-atlas/"><img width="100%" src="https://www.yuwilliam.com/anatomy-transparent.webp" alt="Anatomy Atlas portfolio preview" /></a><br /><strong>Anatomy Atlas</strong><br />Interactive anatomical models, body systems and cutaway visualization.<br /><a href="https://wyu6609.github.io/anatomy-atlas/">Live demo</a> · <a href="https://github.com/wyu6609/anatomy-atlas">Source</a></td>
   </tr>
   <tr>
